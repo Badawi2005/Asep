@@ -1,154 +1,162 @@
-import { Card, CardContent } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { motion } from "framer-motion";
-import {
-  ShoppingCart,
-  Phone,
-  MessageCircle,
-  ShieldCheck,
-  Truck,
-  Egg,
-} from "lucide-react";
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Badawi Farm</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(to bottom, #0f172a, #020617);
+      color: #fff;
+      text-align: center;
+    }
+    .container {
+      max-width: 600px;
+      margin: auto;
+      padding: 30px 20px;
+    }
+    h1 { margin-top: 10px; font-size: 34px; }
+    p { color: #cbd5f5; line-height: 1.6; }
+    .divider { height: 1px; background: #334155; margin: 20px 0; }
+    .badge {
+      display: inline-block; background: #2563eb; padding: 8px 14px;
+      border-radius: 20px; font-size: 14px; margin-bottom: 15px;
+    }
+    .stock {
+      background: #16a34a; padding: 10px; border-radius: 20px;
+      display: inline-block; margin: 15px 0; font-weight: bold;
+    }
+    .box {
+      background: #1e293b; padding: 15px; border-radius: 12px;
+      margin: 12px 0; text-align: left;
+    }
+    input, select {
+      width: 100%; padding: 12px; border-radius: 10px;
+      border: none; margin-top: 6px; font-size: 16px;
+    }
+    .total {
+      font-size: 20px; font-weight: bold; color: #22c55e;
+      margin-top: 10px; text-align: center;
+    }
+    .btn {
+      display: block; width: 100%; padding: 15px; margin: 12px 0;
+      border-radius: 12px; text-decoration: none; font-size: 18px; font-weight: bold;
+    }
+    .eceran { background: #facc15; color: #000; }
+    .grosir { background: #22c55e; color: #000; }
+    footer { margin-top: 30px; font-size: 14px; color: #94a3b8; }
+  </style>
+</head>
+<body>
 
-const WA_NUMBER = "6282132698172";
+<div class="container">
 
-export default function BadawiFarmWebsite() {
-  return (
-    <div className="min-h-screen bg-gradient-to-b from-[#0f172a] to-[#020617] text-white">
+  <div class="badge">⚡ Pelayanan Cepat • Langsung dari Peternakan</div>
 
-      {/* FLOATING WHATSAPP (DESKTOP ONLY) */}
-      <a
-        href={`https://wa.me/${WA_NUMBER}?text=Halo%20Badawi%20Farm,%20saya%20ingin%20order%20telur`}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="hidden md:flex fixed bottom-6 right-6 z-50 items-center gap-2 bg-green-500 hover:bg-green-600 px-5 py-3 rounded-full shadow-2xl transition"
-      >
-        <MessageCircle /> WhatsApp
-      </a>
+  <h1>BADAWI FARM</h1>
+  <p>Supplier Telur Ayam Petelur • Grosir & Eceran</p>
 
-      {/* HERO */}
-      <section className="container mx-auto px-4 md:px-6 py-20 md:py-24 text-center">
-        <motion.h1
-          initial={{ opacity: 0, y: 24 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          className="text-4xl md:text-6xl font-bold tracking-wide"
-        >
-          BADAWI FARM
-        </motion.h1>
-        <p className="mt-6 text-lg text-slate-300 max-w-2xl mx-auto">
-          Supplier Telur Ayam Berkualitas • Grosir & Eceran
-        </p>
-        <div className="mt-8 md:mt-10 flex flex-col sm:flex-row justify-center gap-4">
-          <Button
-            className="rounded-2xl px-8 py-6"
-            onClick={() =>
-              window.open(`https://wa.me/${WA_NUMBER}`, "_blank")
-            }
-          >
-            <ShoppingCart className="mr-2" /> Pesan Sekarang
-          </Button>
-          <Button
-            variant="outline"
-            className="rounded-2xl px-8 py-6"
-            onClick={() =>
-              window.open(
-                `https://wa.me/${WA_NUMBER}?text=Halo%20Badawi%20Farm,%20saya%20ingin%20bertanya`,
-                "_blank"
-              )
-            }
-          >
-            <Phone className="mr-2" /> Hubungi Kami
-          </Button>
-        </div>
-      </section>
+  <div class="divider"></div>
 
-      {/* KEUNGGULAN */}
-      <section className="container mx-auto px-4 md:px-6 py-16 md:py-20">
-        <h2 className="text-3xl font-semibold text-center mb-12">
-          Kenapa Pilih Badawi Farm?
-        </h2>
-        <div className="grid md:grid-cols-3 gap-8">
-          {[{ icon: Egg, title: "Telur Segar", desc: "Langsung dari peternakan" }, { icon: ShieldCheck, title: "Kualitas Terjaga", desc: "Sortir & standar kebersihan" }, { icon: Truck, title: "Pengiriman Cepat", desc: "Siap kirim area sekitar" }].map((item, i) => (
-            <Card key={i} className="bg-white/5 border-white/10 rounded-2xl hover:scale-[1.02] transition">
-              <CardContent className="p-8 text-center">
-                <item.icon className="mx-auto mb-4 text-amber-400" size={36} />
-                <h3 className="text-xl font-semibold mb-2">{item.title}</h3>
-                <p className="text-slate-300 text-sm">{item.desc}</p>
-              </CardContent>
-            </Card>
-          ))}
-        </div>
-      </section>
+  <p>📍 Jepara, Jawa Tengah – Slagi<br>
+     Jl. Rangga Kusuma RT 13 RW 3</p>
+  <p>⏰ Jam Operasional: 10.00 – 17.00</p>
 
-      {/* HARGA */}
-      <section className="container mx-auto px-4 md:px-6 py-16 md:py-20">
-        <h2 className="text-3xl font-semibold text-center mb-12">Harga Telur</h2>
-        <div className="grid md:grid-cols-3 gap-8">
-          {[{ title: "Eceran", price: "Tanya Admin WhatsApp" }, { title: "Grosir", price: "Tanya Admin WhatsApp" }, { title: "Grosir Besar", price: "Tanya Admin WhatsApp" }].map((item, i) => (
-            <Card key={i} className="bg-white/5 border-white/10 rounded-2xl hover:scale-[1.02] transition">
-              <CardContent className="p-8 text-center">
-                <h3 className="text-xl font-semibold mb-4">{item.title}</h3>
-                <p className="text-2xl font-bold text-amber-400">{item.price}</p>
-                <Button
-                  className="mt-6 rounded-xl"
-                  onClick={() => window.open(`https://wa.me/${WA_NUMBER}`, "_blank")}
-                >
-                  Order via WhatsApp
-                </Button>
-              </CardContent>
-            </Card>
-          ))}
-        </div>
-        <p className="text-center text-sm text-slate-400 mt-6">
-          *Harga dapat berubah mengikuti pasar
-        </p>
-      </section>
+  <div class="stock">📦 Stok Hari Ini: TANYA LEWAT WA</div>
 
-      {/* PEMBAYARAN */}
-      <section className="container mx-auto px-4 md:px-6 py-16 md:py-20">
-        <h2 className="text-3xl font-semibold text-center mb-12">Metode Pembayaran</h2>
-        <div className="grid md:grid-cols-3 gap-8">
-          {[{ title: "Transfer Bank", desc: "BCA • BRI • Mandiri • BNI" }, { title: "E-Wallet", desc: "ShopeePay • DANA" }, { title: "Crypto", desc: "USDT • BTC • ETH" }].map((item, i) => (
-            <Card key={i} className="bg-white/5 border-white/10 rounded-2xl">
-              <CardContent className="p-8 text-center">
-                <h3 className="text-xl font-semibold mb-3">{item.title}</h3>
-                <p className="text-slate-300 text-sm">{item.desc}</p>
-                <p className="mt-2 text-slate-400 text-sm">Detail via WhatsApp</p>
-              </CardContent>
-            </Card>
-          ))}
-        </div>
-        <div className="text-center mt-10">
-          <Button
-            className="rounded-xl"
-            onClick={() =>
-              window.open(
-                `https://wa.me/${WA_NUMBER}?text=Halo%20Badawi%20Farm,%20saya%20ingin%20konfirmasi%20pembayaran`,
-                "_blank"
-              )
-            }
-          >
-            Konfirmasi Pembayaran
-          </Button>
-        </div>
-      </section>
+  <!-- INPUT -->
+  <div class="box">
+    <label>Jenis Pembelian</label>
+    <select id="jenis" onchange="hitung()">
+      <option value="eceran">Eceran (Rp 27.500 / kg)</option>
+      <option value="grosir">Grosir (Rp 25.800 / kg)</option>
+    </select>
 
-      {/* FOOTER */}
-      <footer className="container mx-auto px-4 md:px-6 py-16 text-center text-slate-400">
-        <p className="text-lg font-semibold text-white">BADAWI FARM</p>
-        <p className="mt-2">Peternakan & Supplier Telur Ayam</p>
-        <p className="mt-4 text-sm">© {new Date().getFullYear()} Badawi Farm</p>
-      </footer>
-    {/* STICKY CTA MOBILE */}
-      <div className="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-[#020617]/90 backdrop-blur border-t border-white/10 px-4 py-3">
-        <Button
-          className="w-full rounded-xl py-6 text-base"
-          onClick={() => window.open(`https://wa.me/${WA_NUMBER}`, "_blank")}
-        >
-          <ShoppingCart className="mr-2" /> Order via WhatsApp
-        </Button>
-      </div>
+    <label style="margin-top:10px;">Jumlah (KG)</label>
+    <input type="number" id="jumlah" placeholder="Contoh: 10" oninput="hitung()">
+
+    <div class="total" id="totalHarga">Total: Rp 0</div>
+    <div id="warning" style="color:#f87171; margin-top:8px; display:none;">
+      Minimal pembelian GROSIR adalah 10 KG
     </div>
-  );
-}
+  </div>
+
+  <!-- NOTA -->
+  <div class="box" id="notaBox" style="display:none;">
+    <h3 style="text-align:center;margin-top:0;">🧾 NOTA PEMBELIAN</h3>
+    <div class="divider"></div>
+    <p>Jenis: <b id="nJenis">-</b></p>
+    <p>Jumlah: <b id="nJumlah">-</b></p>
+    <p>Harga / KG: <b id="nHarga">-</b></p>
+    <div class="divider"></div>
+    <p style="font-size:20px;">
+      TOTAL: <b id="nTotal" style="color:#22c55e;">Rp 0</b>
+    </p>
+  </div>
+
+  <a id="btnWa" class="btn eceran" href="#">
+    🛒 Pesan via WhatsApp
+  </a>
+
+  <footer>
+    Pembayaran: Tunai • Bank • DANA • ShopeePay • Crypto<br>
+    © Badawi Farm
+  </footer>
+
+</div>
+
+<script>
+  const hargaEceran = 27500;
+  const hargaGrosir = 25800;
+  const minimalGrosir = 10;
+
+  function hitung() {
+    const jenis = document.getElementById("jenis").value;
+    const jumlah = Number(document.getElementById("jumlah").value || 0);
+    const warning = document.getElementById("warning");
+    const btn = document.getElementById("btnWa");
+    const notaBox = document.getElementById("notaBox");
+
+    const harga = jenis === "eceran" ? hargaEceran : hargaGrosir;
+    const total = jumlah * harga;
+
+    document.getElementById("totalHarga").innerText =
+      "Total: Rp " + total.toLocaleString("id-ID");
+
+    if (jenis === "grosir" && jumlah < minimalGrosir) {
+      warning.style.display = "block";
+      notaBox.style.display = "none";
+      btn.style.opacity = "0.5";
+      btn.style.pointerEvents = "none";
+      btn.href = "#";
+      return;
+    } else {
+      warning.style.display = "none";
+      btn.style.opacity = "1";
+      btn.style.pointerEvents = "auto";
+    }
+
+    notaBox.style.display = jumlah > 0 ? "block" : "none";
+    document.getElementById("nJenis").innerText = jenis.toUpperCase();
+    document.getElementById("nJumlah").innerText = jumlah + " KG";
+    document.getElementById("nHarga").innerText =
+      "Rp " + harga.toLocaleString("id-ID");
+    document.getElementById("nTotal").innerText =
+      "Rp " + total.toLocaleString("id-ID");
+
+    const waText =
+      `🧾 NOTA BADAWI FARM%0A` +
+      `Jenis: ${jenis.toUpperCase()}%0A` +
+      `Jumlah: ${jumlah} KG%0A` +
+      `Harga/kg: Rp ${harga.toLocaleString("id-ID")}%0A` +
+      `TOTAL: Rp ${total.toLocaleString("id-ID")}`;
+
+    btn.href = `https://wa.me/6282132698172?text=${waText}`;
+    btn.className = jenis === "eceran" ? "btn eceran" : "btn grosir";
+  }
+</script>
+
+</body>
+</html>
